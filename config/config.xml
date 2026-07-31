@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MailSendConfig>
+  <From>user@example.com</From>
+  <To>user@example.com</To>
+  <Subject>Testing Email Sending with PowerShell</Subject>
+  <Body>テストメール</Body>
+</MailSendConfig>
